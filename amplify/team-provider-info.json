@@ -1,0 +1,52 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-cbmdash123-dev-d8d6c-authRole",
+      "UnauthRoleArn": "arn:aws:iam::602466228798:role/amplify-cbmdash123-dev-d8d6c-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::602466228798:role/amplify-cbmdash123-dev-d8d6c-authRole",
+      "Region": "us-west-2",
+      "DeploymentBucketName": "amplify-cbmdash123-dev-d8d6c-deployment",
+      "UnauthRoleName": "amplify-cbmdash123-dev-d8d6c-unauthRole",
+      "StackName": "amplify-cbmdash123-dev-d8d6c",
+      "StackId": "arn:aws:cloudformation:us-west-2:602466228798:stack/amplify-cbmdash123-dev-d8d6c/38516540-b58d-11f0-b3d9-065ad5854a4f",
+      "AmplifyAppId": "d3cjr0d0h2epa0"
+    },
+    "categories": {
+      "function": {
+        "cbmbackend": {
+          "dbHost": "193.203.168.212",
+          "dbUser": "u478562640_homlyWindows",
+          "dbPass": "H@rdWork@1",
+          "dbName": "u478562640_Windows",
+          "dbHost1": "193.203.168.212",
+          "dbUser1": "u478562640_turboleads",
+          "dbPass1": "H@rdWork@1",
+          "dbName1": "u478562640_turbodebtleads",
+          "dbHost2": "193.203.168.212",
+          "dbUser2": "u478562640_debt_leads",
+          "dbPass2": "H@rdWork@1",
+          "dbName2": "u478562640_debtleads",
+          "dbHost3": "193.203.168.212",
+          "dbUser3": "u478562640_homlyroofing",
+          "dbPass3": "H@rdWork@1",
+          "dbName3": "u478562640_roofing",
+          "dbHost4": "193.203.168.212",
+          "dbUser4": "u478562640_healthliftdb",
+          "dbPass4": "H@rdWork@1",
+          "dbName4": "u478562640_healthlift",
+          "dbHost5": "193.203.168.212",
+          "dbUser5": "u478562640_homlyWindows",
+          "dbPass5": "H@rdWork@1",
+          "dbName5": "u478562640_Windows",
+          "targetEndpoint": "https://leadapi.px.com/api/lead/directpost",
+          "port": "3001",
+          "deploymentBucketName": "amplify-cbmdash123-dev-d8d6c-deployment",
+          "s3Key": "amplify-builds/cbmbackend-7a437538314a52643130-build.zip"
+        }
+      },
+      "api": {
+        "cbmapi": {}
+      }
+    }
+  }
+}

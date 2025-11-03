@@ -1,0 +1,110 @@
+{
+  "permissions": {},
+  "lambdaLayers": [],
+  "environmentVariableList": [
+    {
+      "cloudFormationParameterName": "dbHost",
+      "environmentVariableName": "DB_HOST"
+    },
+    {
+      "cloudFormationParameterName": "dbUser",
+      "environmentVariableName": "DB_USER"
+    },
+    {
+      "cloudFormationParameterName": "dbPass",
+      "environmentVariableName": "DB_PASS"
+    },
+    {
+      "cloudFormationParameterName": "dbName",
+      "environmentVariableName": "DB_NAME"
+    },
+    {
+      "cloudFormationParameterName": "dbHost1",
+      "environmentVariableName": "DB_HOST_1"
+    },
+    {
+      "cloudFormationParameterName": "dbUser1",
+      "environmentVariableName": "DB_USER_1"
+    },
+    {
+      "cloudFormationParameterName": "dbPass1",
+      "environmentVariableName": "DB_PASS_1"
+    },
+    {
+      "cloudFormationParameterName": "dbName1",
+      "environmentVariableName": "DB_NAME_1"
+    },
+    {
+      "cloudFormationParameterName": "dbHost2",
+      "environmentVariableName": "DB_HOST_2"
+    },
+    {
+      "cloudFormationParameterName": "dbUser2",
+      "environmentVariableName": "DB_USER_2"
+    },
+    {
+      "cloudFormationParameterName": "dbPass2",
+      "environmentVariableName": "DB_PASS_2"
+    },
+    {
+      "cloudFormationParameterName": "dbName2",
+      "environmentVariableName": "DB_NAME_2"
+    },
+    {
+      "cloudFormationParameterName": "dbHost3",
+      "environmentVariableName": "DB_HOST_3"
+    },
+    {
+      "cloudFormationParameterName": "dbUser3",
+      "environmentVariableName": "DB_USER_3"
+    },
+    {
+      "cloudFormationParameterName": "dbPass3",
+      "environmentVariableName": "DB_PASS_3"
+    },
+    {
+      "cloudFormationParameterName": "dbName3",
+      "environmentVariableName": "DB_NAME_3"
+    },
+    {
+      "cloudFormationParameterName": "dbHost4",
+      "environmentVariableName": "DB_HOST_4"
+    },
+    {
+      "cloudFormationParameterName": "dbUser4",
+      "environmentVariableName": "DB_USER_4"
+    },
+    {
+      "cloudFormationParameterName": "dbPass4",
+      "environmentVariableName": "DB_PASS_4"
+    },
+    {
+      "cloudFormationParameterName": "dbName4",
+      "environmentVariableName": "DB_NAME_4"
+    },
+    {
+      "cloudFormationParameterName": "dbHost5",
+      "environmentVariableName": "DB_HOST_5"
+    },
+    {
+      "cloudFormationParameterName": "dbUser5",
+      "environmentVariableName": "DB_USER_5"
+    },
+    {
+      "cloudFormationParameterName": "dbPass5",
+      "environmentVariableName": "DB_PASS_5"
+    },
+    {
+      "cloudFormationParameterName": "dbName5",
+      "environmentVariableName": "DB_NAME_5"
+    },
+    {
+      "cloudFormationParameterName": "targetEndpoint",
+      "environmentVariableName": "TARGET_ENDPOINT"
+    },
+    {
+      "cloudFormationParameterName": "port",
+      "environmentVariableName": "PORT"
+    }
+  ]
+}

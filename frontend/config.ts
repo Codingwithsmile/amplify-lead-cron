@@ -1,0 +1,1 @@
+const validUsername = 'admin@crossblade.com';

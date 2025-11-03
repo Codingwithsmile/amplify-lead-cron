@@ -1,0 +1,252 @@
+{
+  "api": {
+    "cbmapi": {
+      "dependsOn": [
+        {
+          "attributes": [
+            "Name",
+            "Arn"
+          ],
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ],
+      "providerPlugin": "awscloudformation",
+      "service": "API Gateway"
+    }
+  },
+  "function": {
+    "cbmbackend": {
+      "build": true,
+      "dependsOn": [],
+      "providerPlugin": "awscloudformation",
+      "service": "Lambda"
+    }
+  },
+  "parameters": {
+    "AMPLIFY_function_cbmbackend_dbHost": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbHost1": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbHost2": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbHost3": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbHost4": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbHost5": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbName": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbName1": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbName2": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbName3": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbName4": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbName5": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbPass": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbPass1": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbPass2": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbPass3": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbPass4": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbPass5": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbUser": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbUser1": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbUser2": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbUser3": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbUser4": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_dbUser5": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_deploymentBucketName": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_port": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_s3Key": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    },
+    "AMPLIFY_function_cbmbackend_targetEndpoint": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "cbmbackend"
+        }
+      ]
+    }
+  }
+}

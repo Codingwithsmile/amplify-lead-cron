@@ -1,0 +1,358 @@
+{
+  "AWSTemplateFormatVersion": "2010-09-09",
+  "Description": "{\"createdOn\":\"Windows\",\"createdBy\":\"Amplify\",\"createdWith\":\"14.2.0\",\"stackType\":\"function-Lambda\",\"metadata\":{\"whyContinueWithGen1\":\"Prefer not to answer\"}}",
+  "Parameters": {
+    "CloudWatchRule": {
+      "Type": "String",
+      "Default": "NONE",
+      "Description": " Schedule Expression"
+    },
+    "deploymentBucketName": {
+      "Type": "String"
+    },
+    "env": {
+      "Type": "String"
+    },
+    "s3Key": {
+      "Type": "String"
+    },
+    "dbHost": {
+      "Type": "String"
+    },
+    "dbUser": {
+      "Type": "String"
+    },
+    "dbPass": {
+      "Type": "String"
+    },
+    "dbName": {
+      "Type": "String"
+    },
+    "dbHost1": {
+      "Type": "String"
+    },
+    "dbUser1": {
+      "Type": "String"
+    },
+    "dbPass1": {
+      "Type": "String"
+    },
+    "dbName1": {
+      "Type": "String"
+    },
+    "dbHost2": {
+      "Type": "String"
+    },
+    "dbUser2": {
+      "Type": "String"
+    },
+    "dbPass2": {
+      "Type": "String"
+    },
+    "dbName2": {
+      "Type": "String"
+    },
+    "dbHost3": {
+      "Type": "String"
+    },
+    "dbUser3": {
+      "Type": "String"
+    },
+    "dbPass3": {
+      "Type": "String"
+    },
+    "dbName3": {
+      "Type": "String"
+    },
+    "dbHost4": {
+      "Type": "String"
+    },
+    "dbUser4": {
+      "Type": "String"
+    },
+    "dbPass4": {
+      "Type": "String"
+    },
+    "dbName4": {
+      "Type": "String"
+    },
+    "dbHost5": {
+      "Type": "String"
+    },
+    "dbUser5": {
+      "Type": "String"
+    },
+    "dbPass5": {
+      "Type": "String"
+    },
+    "dbName5": {
+      "Type": "String"
+    },
+    "targetEndpoint": {
+      "Type": "String"
+    },
+    "port": {
+      "Type": "String"
+    }
+  },
+  "Conditions": {
+    "ShouldNotCreateEnvResources": {
+      "Fn::Equals": [
+        {
+          "Ref": "env"
+        },
+        "NONE"
+      ]
+    }
+  },
+  "Resources": {
+    "LambdaFunction": {
+      "Type": "AWS::Lambda::Function",
+      "Metadata": {
+        "aws:asset:path": "./src",
+        "aws:asset:property": "Code"
+      },
+      "Properties": {
+        "Code": {
+          "S3Bucket": {
+            "Ref": "deploymentBucketName"
+          },
+          "S3Key": {
+            "Ref": "s3Key"
+          }
+        },
+        "Handler": "index.handler",
+        "FunctionName": {
+          "Fn::If": [
+            "ShouldNotCreateEnvResources",
+            "cbmbackend",
+            {
+              "Fn::Join": [
+                "",
+                [
+                  "cbmbackend",
+                  "-",
+                  {
+                    "Ref": "env"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        "Environment": {
+          "Variables": {
+            "ENV": {
+              "Ref": "env"
+            },
+            "REGION": {
+              "Ref": "AWS::Region"
+            },
+            "DB_HOST": {
+              "Ref": "dbHost"
+            },
+            "DB_USER": {
+              "Ref": "dbUser"
+            },
+            "DB_PASS": {
+              "Ref": "dbPass"
+            },
+            "DB_NAME": {
+              "Ref": "dbName"
+            },
+            "DB_HOST_1": {
+              "Ref": "dbHost1"
+            },
+            "DB_USER_1": {
+              "Ref": "dbUser1"
+            },
+            "DB_PASS_1": {
+              "Ref": "dbPass1"
+            },
+            "DB_NAME_1": {
+              "Ref": "dbName1"
+            },
+            "DB_HOST_2": {
+              "Ref": "dbHost2"
+            },
+            "DB_USER_2": {
+              "Ref": "dbUser2"
+            },
+            "DB_PASS_2": {
+              "Ref": "dbPass2"
+            },
+            "DB_NAME_2": {
+              "Ref": "dbName2"
+            },
+            "DB_HOST_3": {
+              "Ref": "dbHost3"
+            },
+            "DB_USER_3": {
+              "Ref": "dbUser3"
+            },
+            "DB_PASS_3": {
+              "Ref": "dbPass3"
+            },
+            "DB_NAME_3": {
+              "Ref": "dbName3"
+            },
+            "DB_HOST_4": {
+              "Ref": "dbHost4"
+            },
+            "DB_USER_4": {
+              "Ref": "dbUser4"
+            },
+            "DB_PASS_4": {
+              "Ref": "dbPass4"
+            },
+            "DB_NAME_4": {
+              "Ref": "dbName4"
+            },
+            "DB_HOST_5": {
+              "Ref": "dbHost5"
+            },
+            "DB_USER_5": {
+              "Ref": "dbUser5"
+            },
+            "DB_PASS_5": {
+              "Ref": "dbPass5"
+            },
+            "DB_NAME_5": {
+              "Ref": "dbName5"
+            },
+            "TARGET_ENDPOINT": {
+              "Ref": "targetEndpoint"
+            },
+            "PORT": {
+              "Ref": "port"
+            }
+          }
+        },
+        "Role": {
+          "Fn::GetAtt": [
+            "LambdaExecutionRole",
+            "Arn"
+          ]
+        },
+        "Runtime": "nodejs22.x",
+        "Layers": [],
+        "Timeout": 25
+      }
+    },
+    "LambdaExecutionRole": {
+      "Type": "AWS::IAM::Role",
+      "Properties": {
+        "RoleName": {
+          "Fn::If": [
+            "ShouldNotCreateEnvResources",
+            "cbmdash123LambdaRole16859c2b",
+            {
+              "Fn::Join": [
+                "",
+                [
+                  "cbmdash123LambdaRole16859c2b",
+                  "-",
+                  {
+                    "Ref": "env"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        "AssumeRolePolicyDocument": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Principal": {
+                "Service": [
+                  "lambda.amazonaws.com"
+                ]
+              },
+              "Action": [
+                "sts:AssumeRole"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "lambdaexecutionpolicy": {
+      "DependsOn": [
+        "LambdaExecutionRole"
+      ],
+      "Type": "AWS::IAM::Policy",
+      "Properties": {
+        "PolicyName": "lambda-execution-policy",
+        "Roles": [
+          {
+            "Ref": "LambdaExecutionRole"
+          }
+        ],
+        "PolicyDocument": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Action": [
+                "logs:CreateLogGroup",
+                "logs:CreateLogStream",
+                "logs:PutLogEvents"
+              ],
+              "Resource": {
+                "Fn::Sub": [
+                  "arn:aws:logs:${region}:${account}:log-group:/aws/lambda/${lambda}:log-stream:*",
+                  {
+                    "region": {
+                      "Ref": "AWS::Region"
+                    },
+                    "account": {
+                      "Ref": "AWS::AccountId"
+                    },
+                    "lambda": {
+                      "Ref": "LambdaFunction"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "Outputs": {
+    "Name": {
+      "Value": {
+        "Ref": "LambdaFunction"
+      }
+    },
+    "Arn": {
+      "Value": {
+        "Fn::GetAtt": [
+          "LambdaFunction",
+          "Arn"
+        ]
+      }
+    },
+    "Region": {
+      "Value": {
+        "Ref": "AWS::Region"
+      }
+    },
+    "LambdaExecutionRole": {
+      "Value": {
+        "Ref": "LambdaExecutionRole"
+      }
+    },
+    "LambdaExecutionRoleArn": {
+      "Value": {
+        "Fn::GetAtt": [
+          "LambdaExecutionRole",
+          "Arn"
+        ]
+      }
+    }
+  }
+}
